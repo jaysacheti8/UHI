@@ -1,0 +1,1537 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Document rdf:about="https://code.earthengine.google.com/">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_565"/>
+        <dc:title>mumbai_landsat_export - Earth Engine Code Editor</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://code.earthengine.google.com/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:34:41</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_565">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/565/code.earthengine.google.com.html"/>
+        <dc:title>mumbai_landsat_export - Earth Engine Code Editor</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://code.earthengine.google.com/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:34:50</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://patarnott.com/pdf/Oake1982_UHI.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>108</prism:volume>
+                <dc:title>Quarterly journal of the royal meteorological society</dc:title>
+                <prism:number>455</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Oke</foaf:surname>
+                        <foaf:givenName>Timothy R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_567"/>
+        <dc:title>The energetic basis of the urban heat island</dc:title>
+        <dc:date>1982</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://patarnott.com/pdf/Oake1982_UHI.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:43:36</dcterms:dateSubmitted>
+        <dc:description>Publisher: John Wiley &amp; Sons, Ltd Bracknell</dc:description>
+        <bib:pages>1–24</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_567">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/567/Oke - 1982 - The energetic basis of the urban heat island.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://patarnott.com/pdf/Oake1982_UHI.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:43:41</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0034425703000798">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>86</prism:volume>
+                <dc:title>Remote sensing of environment</dc:title>
+                <prism:number>3</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Voogt</foaf:surname>
+                        <foaf:givenName>James A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Oke</foaf:surname>
+                        <foaf:givenName>Tim R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Thermal remote sensing of urban climates</dc:title>
+        <dc:date>2003</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0034425703000798</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:43:56</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>370–384</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0034425703003390">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>89</prism:volume>
+                <dc:title>Remote sensing of Environment</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Weng</foaf:surname>
+                        <foaf:givenName>Qihao</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lu</foaf:surname>
+                        <foaf:givenName>Dengsheng</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schubring</foaf:surname>
+                        <foaf:givenName>Jacquelyn</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_570"/>
+        <dc:title>Estimation of land surface temperature–vegetation abundance relationship for urban heat island studies</dc:title>
+        <dc:date>2004</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0034425703003390</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:44:24</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>467–483</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_570">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/570/Weng et al. - 2004 - Estimation of land surface temperature–vegetation abundance relationship for urban heat island studi.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://qihaoweng.net/refereed%20journal/rse04.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:44:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0034425717302900">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>202</prism:volume>
+                <dc:title>Remote sensing of Environment</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gorelick</foaf:surname>
+                        <foaf:givenName>Noel</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hancher</foaf:surname>
+                        <foaf:givenName>Matt</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dixon</foaf:surname>
+                        <foaf:givenName>Mike</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ilyushchenko</foaf:surname>
+                        <foaf:givenName>Simon</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Thau</foaf:surname>
+                        <foaf:givenName>David</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Moore</foaf:surname>
+                        <foaf:givenName>Rebecca</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Google Earth Engine: Planetary-scale geospatial analysis for everyone</dc:title>
+        <dc:date>2017</dc:date>
+        <z:shortTitle>Google Earth Engine</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0034425717302900</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:44:47</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>18–27</bib:pages>
+    </bib:Article>
+    <bib:Book rdf:about="https://www.taylorfrancis.com/books/mono/10.1201/9781315139470/classification-regression-trees-leo-breiman-jerome-friedman-olshen-charles-stone">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Chapman and Hall/CRC</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Breiman</foaf:surname>
+                        <foaf:givenName>Leo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Friedman</foaf:surname>
+                        <foaf:givenName>Jerome</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Olshen</foaf:surname>
+                        <foaf:givenName>Richard A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stone</foaf:surname>
+                        <foaf:givenName>Charles J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_573"/>
+        <dc:title>Classification and regression trees</dc:title>
+        <dc:date>2017</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.taylorfrancis.com/books/mono/10.1201/9781315139470/classification-regression-trees-leo-breiman-jerome-friedman-olshen-charles-stone</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:45:11</dcterms:dateSubmitted>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_573">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/573/Breiman et al. - 2017 - Classification and regression trees.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://imsarchives.nus.edu.sg/oldwww/Programs/014swclass/files/mark.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:45:20</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.tandfonline.com/doi/full/10.1080/01431160304987">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0143-1161,%201366-5901"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zha</foaf:surname>
+                        <foaf:givenName>Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gao</foaf:surname>
+                        <foaf:givenName>J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ni</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Use of normalized difference built-up index in automatically mapping urban areas from TM imagery</dc:title>
+        <dc:date>01/2003</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.tandfonline.com/doi/full/10.1080/01431160304987</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:45:34</dcterms:dateSubmitted>
+        <bib:pages>583-594</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0143-1161,%201366-5901">
+        <prism:volume>24</prism:volume>
+        <dc:title>International Journal of Remote Sensing</dc:title>
+        <dc:identifier>DOI 10.1080/01431160304987</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>International Journal of Remote Sensing</dcterms:alternative>
+        <dc:identifier>ISSN 0143-1161, 1366-5901</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0034425704000574">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>90</prism:volume>
+                <dc:title>Remote Sensing of environment</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sobrino</foaf:surname>
+                        <foaf:givenName>José A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jiménez-Muñoz</foaf:surname>
+                        <foaf:givenName>Juan C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Paolini</foaf:surname>
+                        <foaf:givenName>Leonardo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_577"/>
+        <dc:title>Land surface temperature retrieval from LANDSAT TM 5</dc:title>
+        <dc:date>2004</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0034425704000574</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:46:14</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>434–440</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_577">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/577/Sobrino et al. - 2004 - Land surface temperature retrieval from LANDSAT TM 5.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ri.conicet.gov.ar/bitstream/handle/11336/102356/CONICET_Digital_Nro.3d5d5a05-8348-4927-9718-533ffa0fe5ae_A.pdf?sequence=2&amp;isAllowed=y</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:46:26</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://www.hindawi.com/journals/js/2016/1480307/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1687-725X,%201687-7268"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Avdan</foaf:surname>
+                        <foaf:givenName>Ugur</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jovanovska</foaf:surname>
+                        <foaf:givenName>Gordana</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_579"/>
+        <dc:title>Algorithm for Automated Mapping of Land Surface Temperature Using LANDSAT 8 Satellite Data</dc:title>
+        <dcterms:abstract>Land surface temperature is an important factor in many areas, such as global climate change, hydrological, geo-/biophysical, and urban land use/land cover. As the latest launched satellite from the LANDSAT family, LANDSAT 8 has opened new possibilities for understanding the events on the Earth with remote sensing. This study presents an algorithm for the automatic mapping of land surface temperature from LANDSAT 8 data. The tool was developed using the LANDSAT 8 thermal infrared sensor Band 10 data. Different methods and formulas were used in the algorithm that successfully retrieves the land surface temperature to help us study the thermal environment of the ground surface. To verify the algorithm, the land surface temperature and the near-air temperature were compared. The results showed that, for the first case, the standard deviation was 2.4°C, and for the second case, it was 2.7°C. For future studies, the tool should be refined with
+              in situ
+              measurements of land surface temperature.</dcterms:abstract>
+        <dc:date>2016</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.hindawi.com/journals/js/2016/1480307/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:46:23</dcterms:dateSubmitted>
+        <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+        <bib:pages>1-8</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1687-725X,%201687-7268">
+        <prism:volume>2016</prism:volume>
+        <dc:title>Journal of Sensors</dc:title>
+        <dc:identifier>DOI 10.1155/2016/1480307</dc:identifier>
+        <dcterms:alternative>Journal of Sensors</dcterms:alternative>
+        <dc:identifier>ISSN 1687-725X, 1687-7268</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_579">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/579/Avdan and Jovanovska - 2016 - Algorithm for Automated Mapping of Land Surface Temperature Using LANDSAT 8 Satellite Data.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2016/1480307</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:46:48</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.hindawi.com/journals/amete/2020/4539684/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1687-9309,%201687-9317"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guha</foaf:surname>
+                        <foaf:givenName>Subhanil</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Govil</foaf:surname>
+                        <foaf:givenName>Himanshu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Diwan</foaf:surname>
+                        <foaf:givenName>Prabhat</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_580"/>
+        <dc:title>Monitoring LST-NDVI Relationship Using Premonsoon Landsat Datasets</dc:title>
+        <dcterms:abstract>The present study monitors the interrelationship of land surface temperature (LST) with normalized difference vegetation index (NDVI) in Raipur City of India using premonsoon Landsat satellite sensor for the season of 2002, 2006, 2010, 2014, and 2018. The results describe that the mean LST of Raipur City is gradually increased with time. The value of mean NDVI is higher in the area below mean LST compared to the area above mean LST. The value of mean NDVI is also higher in Landsat 8 data than Landsat 5 and Landsat 7 data. A strong negative LST-NDVI correlation is observed throughout the period. The correlation coefficient is higher in the area above mean LST and lower in the area below mean LST. The value of the correlation coefficient is decreased with time. The mixed urban landscape of the city is closely related to the changes of LST-NDVI relationship. These results provide systematic planning of the urban environment.</dcterms:abstract>
+        <dc:date>2020-06-09</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hindawi.com/journals/amete/2020/4539684/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:46:40</dcterms:dateSubmitted>
+        <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+        <bib:pages>1-15</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1687-9309,%201687-9317">
+        <prism:volume>2020</prism:volume>
+        <dc:title>Advances in Meteorology</dc:title>
+        <dc:identifier>DOI 10.1155/2020/4539684</dc:identifier>
+        <dcterms:alternative>Advances in Meteorology</dcterms:alternative>
+        <dc:identifier>ISSN 1687-9309, 1687-9317</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_580">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/580/Guha et al. - 2020 - Monitoring LST-NDVI Relationship Using Premonsoon Landsat Datasets.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2020/4539684</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:47:11</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S2210670721001517">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>69</prism:volume>
+                <dc:title>Sustainable Cities and Society</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Harmay</foaf:surname>
+                        <foaf:givenName>Nurul Syahira Mohammad</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kim</foaf:surname>
+                        <foaf:givenName>Daeun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Choi</foaf:surname>
+                        <foaf:givenName>Minha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Urban heat island associated with land use/land cover and climate variations in Melbourne, Australia</dc:title>
+        <dc:date>2021</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S2210670721001517</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:47:54</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>102861</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://journals.sagepub.com/doi/10.1177/0975425312473232">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0975-4253,%200976-3546"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gupta</foaf:surname>
+                        <foaf:givenName>Rupesh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Temporal and Spatial Variations of Urban Heat Island Effect in Jaipur City Using Satellite Data</dc:title>
+        <dcterms:abstract>Indian cities are growing rapidly and that results in a wide variety of environmental stresses. In this article, an integrated approach that incorporates Satellite Data and GIS techniques in conjunction with socio-economic data has been used to assess urban environmental issues in Jaipur, the capital city of the Indian state of Rajasthan. The issues addressed in this paper include: changes in land use/land cover changes in surface temperatures based on data collected between 2001 and 2009, and the assessment of surface Urban Heat Island (UHI) both in temperature and vegetation. Least clouded day and night scenes of TERRA/MODIS acquired between 2001 and 2008 have been selected to generate Land Surface Temperature (LST) maps. UHI patterns are analyzed in association with urban vegetation cover, built up land, population density, and surface temperature derived from high-resolution satellite data. The results show that the city has been expanding very rapidly towards the South and South-West due to the presence of Aravalli hills in the Northern direction. The study shows that out of the total area, only 13.12 per cent under moderate potential zone and 0.97 per cent under high UHI potential zone, is located close to the walled city in core region.</dcterms:abstract>
+        <dc:date>09/2012</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.sagepub.com/doi/10.1177/0975425312473232</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:49:06</dcterms:dateSubmitted>
+        <bib:pages>359-374</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0975-4253,%200976-3546">
+        <prism:volume>3</prism:volume>
+        <dc:title>Environment and Urbanization ASIA</dc:title>
+        <dc:identifier>DOI 10.1177/0975425312473232</dc:identifier>
+        <prism:number>2</prism:number>
+        <dcterms:alternative>Environment and Urbanization ASIA</dcterms:alternative>
+        <dc:identifier>ISSN 0975-4253, 0976-3546</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://polipapers.upv.es/index.php/raet/article/view/23510">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Revista de Teledetección</dc:title>
+                <prism:number>66</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pons</foaf:surname>
+                        <foaf:givenName>Xavier</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cea</foaf:surname>
+                        <foaf:givenName>Cristina</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>González-Guerrero</foaf:surname>
+                        <foaf:givenName>Óscar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cristóbal</foaf:surname>
+                        <foaf:givenName>Jordi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_584"/>
+        <dc:title>Landsat Collection 2: key information and recommendations for data users and product developers</dc:title>
+        <dc:date>2025</dc:date>
+        <z:shortTitle>Landsat Collection 2</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://polipapers.upv.es/index.php/raet/article/view/23510</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:50:14</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_584">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/584/Pons et al. - 2025 - Landsat Collection 2 key information and recommendations for data users and product developers.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://polipapers.upv.es/index.php/raet/article/download/23510/17458</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:50:21</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf?source=post_page">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>12</prism:volume>
+                <dc:title>the Journal of machine Learning research</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pedregosa</foaf:surname>
+                        <foaf:givenName>Fabian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Varoquaux</foaf:surname>
+                        <foaf:givenName>Gaël</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gramfort</foaf:surname>
+                        <foaf:givenName>Alexandre</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Michel</foaf:surname>
+                        <foaf:givenName>Vincent</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Thirion</foaf:surname>
+                        <foaf:givenName>Bertrand</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grisel</foaf:surname>
+                        <foaf:givenName>Olivier</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Blondel</foaf:surname>
+                        <foaf:givenName>Mathieu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Prettenhofer</foaf:surname>
+                        <foaf:givenName>Peter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Weiss</foaf:surname>
+                        <foaf:givenName>Ron</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dubourg</foaf:surname>
+                        <foaf:givenName>Vincent</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_586"/>
+        <dc:title>Scikit-learn: Machine learning in Python</dc:title>
+        <dc:date>2011</dc:date>
+        <z:shortTitle>Scikit-learn</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf?source=post_page</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:50:37</dcterms:dateSubmitted>
+        <dc:description>Publisher: JMLR. org</dc:description>
+        <bib:pages>2825–2830</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_586">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/586/Pedregosa et al. - 2011 - Scikit-learn Machine learning in Python.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf?source=post_page</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:50:38</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.static.tu.berlin/fileadmin/www/40000121/Masterarbeiten/Sirsikar_Pratik_Thesis.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sirsikar</foaf:surname>
+                        <foaf:givenName>Pratik Prashant</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_588"/>
+        <dc:title>Greening the Margins: Integrating Urban Green Infrastructure in Slum Neighbourhoods, a Case Study of Mumbai, India</dc:title>
+        <z:shortTitle>Greening the Margins</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.static.tu.berlin/fileadmin/www/40000121/Masterarbeiten/Sirsikar_Pratik_Thesis.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:51:20</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_588">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/588/Sirsikar - Greening the Margins Integrating Urban Green Infrastructure in Slum Neighbourhoods, a Case Study of.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.static.tu.berlin/fileadmin/www/40000121/Masterarbeiten/Sirsikar_Pratik_Thesis.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:51:35</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0198971515300089">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>54</prism:volume>
+                <dc:title>Computers, Environment and Urban Systems</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Debbage</foaf:surname>
+                        <foaf:givenName>Neil</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shepherd</foaf:surname>
+                        <foaf:givenName>J. Marshall</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_590"/>
+        <dc:title>The urban heat island effect and city contiguity</dc:title>
+        <dc:date>2015</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0198971515300089</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:51:45</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>181–194</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_590">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/590/Debbage and Shepherd - 2015 - The urban heat island effect and city contiguity.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://coolgreentrees.org/wp-content/uploads/2024/04/Planning-and-heat-islands-Debbage-2015.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:51:57</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:BookSection rdf:about="urn:isbn:978-3-031-66217-1%20978-3-031-66218-8">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <prism:volume>550</prism:volume>
+                <dc:identifier>ISBN 978-3-031-66217-1 978-3-031-66218-8</dc:identifier>
+                <dc:title>Harnessing AI, Machine Learning, and IoT for Intelligent Business</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cham</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+                <foaf:name>Springer Nature Switzerland</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hamdan</foaf:surname>
+                        <foaf:givenName>Allam</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Braendle</foaf:surname>
+                        <foaf:givenName>Udo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kishore</foaf:surname>
+                        <foaf:givenName>Keerthana Singri</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Venkatesan</foaf:surname>
+                        <foaf:givenName>Soundharyaa</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kumar</foaf:surname>
+                        <foaf:givenName>Tarun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Human‐AI Collaboration in Mitigating Urban Heat Islands Using Satellite Sensing and Imagery Data</dc:title>
+        <dc:date>2024</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.springer.com/10.1007/978-3-031-66218-8_37</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:52:45</dcterms:dateSubmitted>
+        <dc:description>Series Title: Studies in Systems, Decision and Control
+DOI: 10.1007/978-3-031-66218-8_37</dc:description>
+        <bib:pages>469-480</bib:pages>
+    </bib:BookSection>
+    <bib:Article rdf:about="https://www.cspub-fce-submission.org/index.php/fce/article/view/55">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>11</prism:volume>
+                <dc:title>Future Cities and Environment</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chanpichaigosol</foaf:surname>
+                        <foaf:givenName>Nuttapon</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chaichana</foaf:surname>
+                        <foaf:givenName>Chatchawan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chu</foaf:surname>
+                        <foaf:givenName>Chen-Yeon</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Srivanit</foaf:surname>
+                        <foaf:givenName>Manat</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rinchumphu</foaf:surname>
+                        <foaf:givenName>Damronksak</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chou</foaf:surname>
+                        <foaf:givenName>Tien-Yin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yeh</foaf:surname>
+                        <foaf:givenName>Mei-Ling</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Model Prediction of Land Surface Temperature from Satellite Data with Machine Learning</dc:title>
+        <dc:date>2025</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cspub-fce-submission.org/index.php/fce/article/view/55</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:52:50</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0048969716323853">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>577</prism:volume>
+                <dc:title>Science of the Total Environment</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Estoque</foaf:surname>
+                        <foaf:givenName>Ronald C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Murayama</foaf:surname>
+                        <foaf:givenName>Yuji</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Myint</foaf:surname>
+                        <foaf:givenName>Soe W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Effects of landscape composition and pattern on land surface temperature: An urban heat island study in the megacities of Southeast Asia</dc:title>
+        <dc:date>2017</dc:date>
+        <z:shortTitle>Effects of landscape composition and pattern on land surface temperature</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0048969716323853</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:53:12</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>349–359</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0924271616000265">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>114</prism:volume>
+                <dc:title>ISPRS journal of photogrammetry and remote sensing</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Belgiu</foaf:surname>
+                        <foaf:givenName>Mariana</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Drăguţ</foaf:surname>
+                        <foaf:givenName>Lucian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Random forest in remote sensing: A review of applications and future directions</dc:title>
+        <dc:date>2016</dc:date>
+        <z:shortTitle>Random forest in remote sensing</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0924271616000265</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:54:30</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>24–31</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="#item_595">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mohan</foaf:surname>
+                        <foaf:givenName>Manju</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kandya</foaf:surname>
+                        <foaf:givenName>Anurag</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Battiprolu</foaf:surname>
+                        <foaf:givenName>Arunachalam</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_596"/>
+        <dc:title>Urban heat island effect over national capital region of India: a study using the temperature trends</dc:title>
+        <dc:date>2011</dc:date>
+        <z:shortTitle>Urban heat island effect over national capital region of India</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>Publisher: Scientific Research</dc:description>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_596">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/596/Mohan et al. - 2011 - Urban heat island effect over national capital region of India a study using the temperature trends.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.academia.edu/download/37451865/TEMPERATURE_TRENDS_PAPER_-_KANDYA_-_2011.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:54:47</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://journals.sagepub.com/doi/10.1177/0309133312461032">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0309-1333,%201477-0296"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Coutts</foaf:surname>
+                        <foaf:givenName>Andrew M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tapper</foaf:surname>
+                        <foaf:givenName>Nigel J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Beringer</foaf:surname>
+                        <foaf:givenName>Jason</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Loughnan</foaf:surname>
+                        <foaf:givenName>Margaret</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Demuzere</foaf:surname>
+                        <foaf:givenName>Matthias</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Watering our cities: The capacity for Water Sensitive Urban Design to support urban cooling and improve human thermal comfort in the Australian context</dc:title>
+        <dcterms:abstract>Urban drainage infrastructure is generally designed to rapidly export stormwater away from the urban environment to minimize flood risk created by extensive impervious surface cover. This deficit is resolved by importing high-quality potable water for irrigation. However, cities and towns at times face water restrictions in response to drought and water scarcity. This can exacerbate heating and drying, and promote the development of unfavourable urban climates. The combination of excessive heating driven by urban development, low water availability and future climate change impacts could compromise human health and amenity for urban dwellers. This paper draws on existing literature to demonstrate the potential of Water Sensitive Urban Design (WSUD) to help improve outdoor human thermal comfort in urban areas and support Climate Sensitive Urban Design (CSUD) objectives within the Australian context. WSUD provides a mechanism for retaining water in the urban landscape through stormwater harvesting and reuse while also reducing urban temperatures through enhanced evapotranspiration and surface cooling. Research suggests that WSUD features are broadly capable of lowering temperatures and improving human thermal comfort, and when integrated with vegetation (especially trees) have potential to meet CSUD objectives. However, the degree of benefit (the intensity of cooling and improvements to human thermal comfort) depends on a multitude of factors including local environmental conditions, the design and placement of the systems, and the nature of the surrounding urban landscape. We suggest that WSUD can provide a source of water across Australian urban environments for landscape irrigation and soil moisture replenishment to maximize the urban climatic benefits of existing vegetation and green spaces. WSUD should be implemented strategically into the urban landscape, targeting areas of high heat exposure, with many distributed WSUD features at regular intervals to promote infiltration and evapotranspiration, and maintain tree health.</dcterms:abstract>
+        <dc:date>02/2013</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Watering our cities</z:shortTitle>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.sagepub.com/doi/10.1177/0309133312461032</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:55:18</dcterms:dateSubmitted>
+        <bib:pages>2-28</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0309-1333,%201477-0296">
+        <prism:volume>37</prism:volume>
+        <dc:title>Progress in Physical Geography: Earth and Environment</dc:title>
+        <dc:identifier>DOI 10.1177/0309133312461032</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Progress in Physical Geography: Earth and Environment</dcterms:alternative>
+        <dc:identifier>ISSN 0309-1333, 1477-0296</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://link.springer.com/10.1007/s10668-025-06161-z">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1573-2975"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Das</foaf:surname>
+                        <foaf:givenName>Manob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Das</foaf:surname>
+                        <foaf:givenName>Arijit</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Das</foaf:surname>
+                        <foaf:givenName>Subhajit</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pereira</foaf:surname>
+                        <foaf:givenName>Paulo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Assessing urban heat island dynamics in India: the role of socio-economic and environmental factors</dc:title>
+        <dc:date>2025-04-16</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Assessing urban heat island dynamics in India</z:shortTitle>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.springer.com/10.1007/s10668-025-06161-z</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:56:01</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1573-2975">
+        <dc:title>Environment, Development and Sustainability</dc:title>
+        <dc:identifier>DOI 10.1007/s10668-025-06161-z</dc:identifier>
+        <dcterms:alternative>Environ Dev Sustain</dcterms:alternative>
+        <dc:identifier>ISSN 1573-2975</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://link.springer.com/10.1007/s13762-024-06266-4">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1735-1472,%201735-2630"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kavathekar</foaf:surname>
+                        <foaf:givenName>V.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tripathy</foaf:surname>
+                        <foaf:givenName>A. K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chettri</foaf:surname>
+                        <foaf:givenName>S. K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bhanage</foaf:surname>
+                        <foaf:givenName>V.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Evaluation of land use land cover dynamics and urban heat island effects over Mumbai metropolitan Region, India</dc:title>
+        <dc:date>08/2025</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.springer.com/10.1007/s13762-024-06266-4</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:56:03</dcterms:dateSubmitted>
+        <bib:pages>11345-11368</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1735-1472,%201735-2630">
+        <prism:volume>22</prism:volume>
+        <dc:title>International Journal of Environmental Science and Technology</dc:title>
+        <dc:identifier>DOI 10.1007/s13762-024-06266-4</dc:identifier>
+        <prism:number>12</prism:number>
+        <dcterms:alternative>Int. J. Environ. Sci. Technol.</dcterms:alternative>
+        <dc:identifier>ISSN 1735-1472, 1735-2630</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://www.preprints.org/frontend/manuscript/087d2f7ebc9bd32f56785cb866d6a737/download_pub">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Neware</foaf:surname>
+                        <foaf:givenName>Rahul</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_601"/>
+        <dc:title>Comparative Analysis of Land Cover Classification Using ML and SVM Classifier for LISS-iv Data</dc:title>
+        <dc:date>2019</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.preprints.org/frontend/manuscript/087d2f7ebc9bd32f56785cb866d6a737/download_pub</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:04</dcterms:dateSubmitted>
+        <dc:description>Publisher: Preprints</dc:description>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_601">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/601/Neware - 2019 - Comparative Analysis of Land Cover Classification Using ML and SVM Classifier for LISS-iv Data.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.preprints.org/frontend/manuscript/087d2f7ebc9bd32f56785cb866d6a737/download_pub</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:06</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://www.mdpi.com/2504-3900/2/7/358">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>2</prism:volume><dc:title>Proceedings</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>MDPI</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kaplan</foaf:surname>
+                        <foaf:givenName>Gordana</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Avdan</foaf:surname>
+                        <foaf:givenName>Ugur</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Avdan</foaf:surname>
+                        <foaf:givenName>Zehra Yigit</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Urban heat island analysis using the landsat 8 satellite data: A case study in Skopje, Macedonia</dc:title>
+        <dc:date>2018</dc:date>
+        <z:shortTitle>Urban heat island analysis using the landsat 8 satellite data</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.mdpi.com/2504-3900/2/7/358</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:19</dcterms:dateSubmitted>
+        <dc:description>Issue: 7</dc:description>
+        <bib:pages>358</bib:pages>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=EEJVEQAAQBAJ&amp;oi=fnd&amp;pg=PA68&amp;dq=AI+model+for+predicting+UHI&amp;ots=mRm0e7M_Uc&amp;sig=KEnPH8TTEiYDSfQT2ts6t_rUzEk">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>The 4th International scientific and practical conference “Development of higher education: trends and prospects”(January 28–31, 2025) Rotterdam, Netherlands. International Science Group. 2025. 250 p.</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Keung</foaf:surname>
+                        <foaf:givenName>Kwok</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yan</foaf:surname>
+                        <foaf:givenName>Li Hoi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>THE ROLE OF AI-POWERED PREDICTIVE MODELING IN COMBATING URBAN HEAT ISLANDS</dc:title>
+        <dc:date>2025</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=EEJVEQAAQBAJ&amp;oi=fnd&amp;pg=PA68&amp;dq=AI+model+for+predicting+UHI&amp;ots=mRm0e7M_Uc&amp;sig=KEnPH8TTEiYDSfQT2ts6t_rUzEk</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:56</dcterms:dateSubmitted>
+        <bib:pages>68</bib:pages>
+    </rdf:Description>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S1574954125002936">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>Ecological Informatics</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Mo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Xiong</foaf:surname>
+                        <foaf:givenName>Ziheng</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhou</foaf:surname>
+                        <foaf:givenName>Shiqi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhao</foaf:surname>
+                        <foaf:givenName>Jiayu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sun</foaf:surname>
+                        <foaf:givenName>Chuanhao</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Yuankai</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Lie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tan</foaf:surname>
+                        <foaf:givenName>Soon Keat</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Integrating generative AI and climate modeling for urban heat island mitigation</dc:title>
+        <dc:date>2025</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1574954125002936</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:57</dcterms:dateSubmitted>
+        <dc:description>Publisher: Elsevier</dc:description>
+        <bib:pages>103284</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://mediterraneanpublications.com/mejnsar/article/view/920">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>International Journal of Nature and Science Advance Research</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>AFOLABI</foaf:surname>
+                        <foaf:givenName>OLALEKAN</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>ADEOYE</foaf:surname>
+                        <foaf:givenName>OLUWASEUN PETER</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>EBERECHI</foaf:surname>
+                        <foaf:givenName>DIKE GOODLUCK</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>CHINONYEREM</foaf:surname>
+                        <foaf:givenName>CONFIDENCE ADIMCHI</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_606"/>
+        <dc:title>LEVERAGING REMOTE SENSING, GIS, AND AI-BASED URBAN CLIMATE MODELLING TO MITIGATE URBAN HEAT ISLAND EFFECTS IN RAPIDLY EXPANDING TROPICAL MEGACITIES</dc:title>
+        <dc:date>2025</dc:date>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://mediterraneanpublications.com/mejnsar/article/view/920</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:57:58</dcterms:dateSubmitted>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_606">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/606/AFOLABI et al. - 2025 - LEVERAGING REMOTE SENSING, GIS, AND AI-BASED URBAN CLIMATE MODELLING TO MITIGATE URBAN HEAT ISLAND E.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://mediterraneanpublications.com/mejnsar/article/download/920/990</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:58:11</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://developers.google.com/earth-engine/datasets/tags/uhi">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>Google for Developers</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_608"/>
+        <dc:title>Datasets tagged uhi in Earth Engine | Earth Engine Data Catalog</dc:title>
+        <dcterms:abstract>Datasets tagged uhi</dcterms:abstract>
+        <z:language>en</z:language>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://developers.google.com/earth-engine/datasets/tags/uhi</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:59:03</dcterms:dateSubmitted>
+    </bib:Document>
+    <z:Attachment rdf:about="#item_608">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/608/uhi.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://developers.google.com/earth-engine/datasets/tags/uhi</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-20 18:59:09</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+</rdf:RDF>
